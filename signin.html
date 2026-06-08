@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sign In</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial;
+    background: linear-gradient(to right,#3e2723,#6d4c41);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:10px;
+    width:300px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.3);
+}
+
+.container h2{
+    margin-bottom:20px;
+    color:#3e2323;
+}
+
+input{
+    width:100%;
+    padding:10px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+button{
+    width:100%;
+    padding:10px;
+    background:#d4af37;
+    border:none;
+    color:white;
+    font-size:16px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#b8962e;
+}
+
+a{
+    text-decoration:none;
+    color:#3e2723;
+    font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h2>Sign In</h2>
+
+<form>
+<input type="email" placeholder="Enter Email" required>
+<input type="password" placeholder="Enter Password" required>
+
+<button type="submit">Login</button>
+
+<p>Don't have account? <a href="#">Register</a></p>
+</form>
+
+</div>
+
+</body>
+</html>

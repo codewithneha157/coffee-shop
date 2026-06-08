@@ -1,0 +1,68 @@
+<!doctype html>
+<html>
+  <head>
+    <title >Order Online</title>
+
+    <style>
+      body {
+        font-family: Arial;
+        background: #3e2723;
+        text-align: center;
+      }
+
+      .order-text{
+        color: aliceblue;
+        
+      }
+      .container {
+        background: white;
+        width: 350px;
+        margin: auto;
+        margin-top: 50px;
+        padding: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgb(200, 112, 120);
+      }
+
+      input,
+      select {
+        width: 90%;
+        padding: 10px;
+        margin: 10px;
+      }
+
+      button {
+        background: #c59d5f;
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 5px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <h1> Order Online</h1>
+
+    <div class="container">
+      <input type="text" placeholder="Enter your name" />
+
+      <input type="text" placeholder="Enter your phone number" />
+
+      <input type="text" placeholder="location" />
+
+      <select>
+        <option>Select Item</option>
+        <option>Coffee</option>
+        <option>Cold Coffee</option>
+        <option>Sandwich</option>
+        <option>Burger</option>
+        <option>French fries</option>
+      </select>
+
+      <input type="number" placeholder="Quantity" />
+
+      <button>Place Order</button>
+    </div>
+  </body>
+</html>
